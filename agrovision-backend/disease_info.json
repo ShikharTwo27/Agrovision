@@ -1,0 +1,1370 @@
+{
+  "Apple___Apple_scab": {
+    "name_en": "Apple Scab",
+    "name_hi": "Apple Scab",
+    "name_gu": "Apple Scab",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing dark, scabby lesions on leaves and fruit.",
+      "treatment": [
+        "Apply fungicides in early spring. Remove infected leaves and fruit. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Keep the area clean of fallen leaves. Prune for good air circulation."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing dark, scabby lesions on leaves and fruit.",
+      "treatment": [
+        "Apply fungicides in early spring. Remove infected leaves and fruit. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Keep the area clean of fallen leaves. Prune for good air circulation."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing dark, scabby lesions on leaves and fruit.",
+      "treatment": [
+        "Apply fungicides in early spring. Remove infected leaves and fruit. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Keep the area clean of fallen leaves. Prune for good air circulation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Apple___Black_rot": {
+    "name_en": "Black Rot",
+    "name_hi": "Black Rot",
+    "name_gu": "Black Rot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Apple___Cedar_apple_rust": {
+    "name_en": "Cedar Apple Rust",
+    "name_hi": "Cedar Apple Rust",
+    "name_gu": "Cedar Apple Rust",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing yellow-orange spots on leaves.",
+      "treatment": [
+        "Apply fungicides during spring. Remove nearby cedar trees if possible."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Remove cedar trees within a mile radius."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing yellow-orange spots on leaves.",
+      "treatment": [
+        "Apply fungicides during spring. Remove nearby cedar trees if possible."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Remove cedar trees within a mile radius."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing yellow-orange spots on leaves.",
+      "treatment": [
+        "Apply fungicides during spring. Remove nearby cedar trees if possible."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Remove cedar trees within a mile radius."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Apple___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Blueberry___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Cherry___Powdery_mildew": {
+    "name_en": "Powdery Mildew",
+    "name_hi": "Powdery Mildew",
+    "name_gu": "Powdery Mildew",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Cherry___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Corn___Cercospora_leaf_spot": {
+    "name_en": "Cercospora Leaf Spot",
+    "name_hi": "Cercospora Leaf Spot",
+    "name_gu": "Cercospora Leaf Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Corn___Common_rust": {
+    "name_en": "Common Rust",
+    "name_hi": "Common Rust",
+    "name_gu": "Common Rust",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing reddish-brown pustules on leaves.",
+      "treatment": [
+        "Apply fungicides early. Remove infected leaves."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Ensure good air circulation."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing reddish-brown pustules on leaves.",
+      "treatment": [
+        "Apply fungicides early. Remove infected leaves."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Ensure good air circulation."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing reddish-brown pustules on leaves.",
+      "treatment": [
+        "Apply fungicides early. Remove infected leaves."
+      ],
+      "prevention": [
+        "Plant resistant varieties. Ensure good air circulation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Corn___Northern_Leaf_Blight": {
+    "name_en": "Northern Leaf Blight",
+    "name_hi": "Northern Leaf Blight",
+    "name_gu": "Northern Leaf Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing long, cigar-shaped lesions on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove and destroy infected leaves."
+      ],
+      "prevention": [
+        "Use resistant hybrids. Practice crop rotation. Manage crop residue."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing long, cigar-shaped lesions on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove and destroy infected leaves."
+      ],
+      "prevention": [
+        "Use resistant hybrids. Practice crop rotation. Manage crop residue."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing long, cigar-shaped lesions on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove and destroy infected leaves."
+      ],
+      "prevention": [
+        "Use resistant hybrids. Practice crop rotation. Manage crop residue."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Corn___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Grape___Black_rot": {
+    "name_en": "Black Rot",
+    "name_hi": "Black Rot",
+    "name_gu": "Black Rot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing circular brown spots on leaves and fruit rot.",
+      "treatment": [
+        "Remove infected parts. Apply copper-based fungicides. Improve air circulation."
+      ],
+      "prevention": [
+        "Prune properly. Remove mummified fruit. Use disease-resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "name_en": "Esca (Black Measles)",
+    "name_hi": "Esca (Black Measles)",
+    "name_gu": "Esca (Black Measles)",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A complex disease causing leaf discoloration and wood decay.",
+      "treatment": [
+        "Remove infected wood. No effective chemical treatment available."
+      ],
+      "prevention": [
+        "Use clean planting material. Avoid wounds during pruning. Maintain vine vigor."
+      ]
+    },
+    "hi": {
+      "description": "A complex disease causing leaf discoloration and wood decay.",
+      "treatment": [
+        "Remove infected wood. No effective chemical treatment available."
+      ],
+      "prevention": [
+        "Use clean planting material. Avoid wounds during pruning. Maintain vine vigor."
+      ]
+    },
+    "gu": {
+      "description": "A complex disease causing leaf discoloration and wood decay.",
+      "treatment": [
+        "Remove infected wood. No effective chemical treatment available."
+      ],
+      "prevention": [
+        "Use clean planting material. Avoid wounds during pruning. Maintain vine vigor."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Grape___Leaf_blight": {
+    "name_en": "Leaf Blight",
+    "name_hi": "Leaf Blight",
+    "name_gu": "Leaf Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Grape___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "name_en": "Haunglongbing (Citrus Greening)",
+    "name_hi": "Haunglongbing (Citrus Greening)",
+    "name_gu": "Haunglongbing (Citrus Greening)",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A bacterial disease causing yellow shoots, misshapen fruit, and tree decline.",
+      "treatment": [
+        "No cure available. Remove infected trees. Control psyllid vectors."
+      ],
+      "prevention": [
+        "Use certified disease-free nursery stock. Control Asian citrus psyllid."
+      ]
+    },
+    "hi": {
+      "description": "A bacterial disease causing yellow shoots, misshapen fruit, and tree decline.",
+      "treatment": [
+        "No cure available. Remove infected trees. Control psyllid vectors."
+      ],
+      "prevention": [
+        "Use certified disease-free nursery stock. Control Asian citrus psyllid."
+      ]
+    },
+    "gu": {
+      "description": "A bacterial disease causing yellow shoots, misshapen fruit, and tree decline.",
+      "treatment": [
+        "No cure available. Remove infected trees. Control psyllid vectors."
+      ],
+      "prevention": [
+        "Use certified disease-free nursery stock. Control Asian citrus psyllid."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Peach___Bacterial_spot": {
+    "name_en": "Bacterial Spot",
+    "name_hi": "Bacterial Spot",
+    "name_gu": "Bacterial Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "hi": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "gu": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Peach___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "name_en": "Bacterial Spot",
+    "name_hi": "Bacterial Spot",
+    "name_gu": "Bacterial Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "hi": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "gu": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Pepper,_bell___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Potato___Early_blight": {
+    "name_en": "Early Blight",
+    "name_hi": "Early Blight",
+    "name_gu": "Early Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Potato___Late_blight": {
+    "name_en": "Late Blight",
+    "name_hi": "Late Blight",
+    "name_gu": "Late Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "hi": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "gu": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Potato___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Raspberry___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Soybean___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Squash___Powdery_mildew": {
+    "name_en": "Powdery Mildew",
+    "name_hi": "Powdery Mildew",
+    "name_gu": "Powdery Mildew",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing white powdery growth on leaves.",
+      "treatment": [
+        "Apply sulfur or potassium bicarbonate sprays. Improve air circulation."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Use resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Strawberry___Leaf_scorch": {
+    "name_en": "Leaf Scorch",
+    "name_hi": "Leaf Scorch",
+    "name_gu": "Leaf Scorch",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing purple to brown leaf spots.",
+      "treatment": [
+        "Apply fungicides. Remove old infected leaves."
+      ],
+      "prevention": [
+        "Remove infected leaves after harvest. Use resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing purple to brown leaf spots.",
+      "treatment": [
+        "Apply fungicides. Remove old infected leaves."
+      ],
+      "prevention": [
+        "Remove infected leaves after harvest. Use resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing purple to brown leaf spots.",
+      "treatment": [
+        "Apply fungicides. Remove old infected leaves."
+      ],
+      "prevention": [
+        "Remove infected leaves after harvest. Use resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Strawberry___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Bacterial_spot": {
+    "name_en": "Bacterial Spot",
+    "name_hi": "Bacterial Spot",
+    "name_gu": "Bacterial Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "hi": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "gu": {
+      "description": "A bacterial disease causing dark spots on leaves and fruit.",
+      "treatment": [
+        "Apply copper-based bactericides. Remove infected plants."
+      ],
+      "prevention": [
+        "Use disease-free seeds. Practice crop rotation. Avoid overhead irrigation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Early_blight": {
+    "name_en": "Early Blight",
+    "name_hi": "Early Blight",
+    "name_gu": "Early Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing dark brown spots with concentric rings on leaves.",
+      "treatment": [
+        "Apply fungicides. Remove infected leaves. Ensure good air circulation."
+      ],
+      "prevention": [
+        "Use resistant varieties. Mulch around plants. Practice crop rotation."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Late_blight": {
+    "name_en": "Late Blight",
+    "name_hi": "Late Blight",
+    "name_gu": "Late Blight",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "hi": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "gu": {
+      "description": "A devastating disease causing large, dark brown lesions on leaves and stems.",
+      "treatment": [
+        "Apply fungicides immediately. Remove and destroy infected plants."
+      ],
+      "prevention": [
+        "Use certified disease-free seeds. Avoid overhead watering. Ensure good drainage."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Leaf_Mold": {
+    "name_en": "Leaf Mold",
+    "name_hi": "Leaf Mold",
+    "name_gu": "Leaf Mold",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing yellow spots on upper leaf surfaces.",
+      "treatment": [
+        "Improve ventilation. Apply fungicides. Remove infected leaves."
+      ],
+      "prevention": [
+        "Reduce humidity. Ensure good air circulation. Use resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing yellow spots on upper leaf surfaces.",
+      "treatment": [
+        "Improve ventilation. Apply fungicides. Remove infected leaves."
+      ],
+      "prevention": [
+        "Reduce humidity. Ensure good air circulation. Use resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing yellow spots on upper leaf surfaces.",
+      "treatment": [
+        "Improve ventilation. Apply fungicides. Remove infected leaves."
+      ],
+      "prevention": [
+        "Reduce humidity. Ensure good air circulation. Use resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "name_en": "Septoria Leaf Spot",
+    "name_hi": "Septoria Leaf Spot",
+    "name_gu": "Septoria Leaf Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing small circular spots with gray centers.",
+      "treatment": [
+        "Apply fungicides. Remove infected lower leaves. Mulch soil."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Remove debris."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing small circular spots with gray centers.",
+      "treatment": [
+        "Apply fungicides. Remove infected lower leaves. Mulch soil."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Remove debris."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing small circular spots with gray centers.",
+      "treatment": [
+        "Apply fungicides. Remove infected lower leaves. Mulch soil."
+      ],
+      "prevention": [
+        "Avoid overhead watering. Space plants properly. Remove debris."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Spider_mites": {
+    "name_en": "Spider Mites",
+    "name_hi": "Spider Mites",
+    "name_gu": "Spider Mites",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "Tiny pests causing stippling and webbing on leaves.",
+      "treatment": [
+        "Apply miticides or insecticidal soap. Increase humidity. Introduce predatory mites."
+      ],
+      "prevention": [
+        "Monitor plants regularly. Maintain proper humidity. Avoid drought stress."
+      ]
+    },
+    "hi": {
+      "description": "Tiny pests causing stippling and webbing on leaves.",
+      "treatment": [
+        "Apply miticides or insecticidal soap. Increase humidity. Introduce predatory mites."
+      ],
+      "prevention": [
+        "Monitor plants regularly. Maintain proper humidity. Avoid drought stress."
+      ]
+    },
+    "gu": {
+      "description": "Tiny pests causing stippling and webbing on leaves.",
+      "treatment": [
+        "Apply miticides or insecticidal soap. Increase humidity. Introduce predatory mites."
+      ],
+      "prevention": [
+        "Monitor plants regularly. Maintain proper humidity. Avoid drought stress."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Target_Spot": {
+    "name_en": "Target Spot",
+    "name_hi": "Target Spot",
+    "name_gu": "Target Spot",
+    "severity": "moderate",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A fungal disease causing brown spots with concentric rings.",
+      "treatment": [
+        "Apply fungicides. Remove infected plant parts."
+      ],
+      "prevention": [
+        "Practice crop rotation. Ensure good air circulation. Avoid overhead watering."
+      ]
+    },
+    "hi": {
+      "description": "A fungal disease causing brown spots with concentric rings.",
+      "treatment": [
+        "Apply fungicides. Remove infected plant parts."
+      ],
+      "prevention": [
+        "Practice crop rotation. Ensure good air circulation. Avoid overhead watering."
+      ]
+    },
+    "gu": {
+      "description": "A fungal disease causing brown spots with concentric rings.",
+      "treatment": [
+        "Apply fungicides. Remove infected plant parts."
+      ],
+      "prevention": [
+        "Practice crop rotation. Ensure good air circulation. Avoid overhead watering."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "name_en": "Tomato Yellow Leaf Curl Virus",
+    "name_hi": "Tomato Yellow Leaf Curl Virus",
+    "name_gu": "Tomato Yellow Leaf Curl Virus",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A viral disease causing upward curling and yellowing of leaves.",
+      "treatment": [
+        "No cure. Remove infected plants. Control whitefly vectors."
+      ],
+      "prevention": [
+        "Use virus-free transplants. Control whiteflies. Use resistant varieties."
+      ]
+    },
+    "hi": {
+      "description": "A viral disease causing upward curling and yellowing of leaves.",
+      "treatment": [
+        "No cure. Remove infected plants. Control whitefly vectors."
+      ],
+      "prevention": [
+        "Use virus-free transplants. Control whiteflies. Use resistant varieties."
+      ]
+    },
+    "gu": {
+      "description": "A viral disease causing upward curling and yellowing of leaves.",
+      "treatment": [
+        "No cure. Remove infected plants. Control whitefly vectors."
+      ],
+      "prevention": [
+        "Use virus-free transplants. Control whiteflies. Use resistant varieties."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "name_en": "Tomato Mosaic Virus",
+    "name_hi": "Tomato Mosaic Virus",
+    "name_gu": "Tomato Mosaic Virus",
+    "severity": "high",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "A viral disease causing mottled, distorted leaves and reduced yield.",
+      "treatment": [
+        "No cure. Remove infected plants. Disinfect tools."
+      ],
+      "prevention": [
+        "Use resistant varieties. Wash hands after smoking. Disinfect tools."
+      ]
+    },
+    "hi": {
+      "description": "A viral disease causing mottled, distorted leaves and reduced yield.",
+      "treatment": [
+        "No cure. Remove infected plants. Disinfect tools."
+      ],
+      "prevention": [
+        "Use resistant varieties. Wash hands after smoking. Disinfect tools."
+      ]
+    },
+    "gu": {
+      "description": "A viral disease causing mottled, distorted leaves and reduced yield.",
+      "treatment": [
+        "No cure. Remove infected plants. Disinfect tools."
+      ],
+      "prevention": [
+        "Use resistant varieties. Wash hands after smoking. Disinfect tools."
+      ]
+    },
+    "pesticide": {}
+  },
+  "Tomato___healthy": {
+    "name_en": "Healthy",
+    "name_hi": "Healthy",
+    "name_gu": "Healthy",
+    "severity": "none",
+    "causes": [],
+    "symptom_patterns": [],
+    "en": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "hi": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "gu": {
+      "description": "The plant appears healthy with no visible signs of disease.",
+      "treatment": [
+        "No treatment needed. Continue regular care and monitoring."
+      ],
+      "prevention": [
+        "Maintain good growing practices. Monitor regularly for any changes."
+      ]
+    },
+    "pesticide": {}
+  }
+}
