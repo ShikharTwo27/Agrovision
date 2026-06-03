@@ -186,16 +186,8 @@ The frontend will run on `http://localhost:5173`
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
 
-This project is licensed under the MIT License.
 
-## 🙏 Acknowledgments
-
-This project integrates models and datasets from:
-- [PlantLeafDiseaseDetection](https://github.com/mayur7garg/PlantLeafDiseaseDetection) by Mayur Garg
-- [Agrosense](https://github.com/Rushij07/Agrosense) by Rushij07
-- PlantVillage Dataset (Kaggle)
 
 ## 📧 Contact
 
