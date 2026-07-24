@@ -7,7 +7,7 @@ Unlike generic agricultural tutorials, AgroVision combines agronomic advice with
 
 ---
 
-## 🚀 Unique Selling Propositions (USPs)
+## Unique Selling Propositions (USPs)
 
 - **Dual-Model ML Pipeline**: 
   - **Plant Disease Diagnosis**: A custom CNN (MobileNetV2 backbone) trained on the PlantVillage dataset (87,900+ images) classifying **38 disease classes** across 14 crop species with real-time confidence scores.
@@ -26,7 +26,7 @@ Unlike generic agricultural tutorials, AgroVision combines agronomic advice with
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 - **Core**: Python, Flask, Flask-CORS
@@ -42,7 +42,7 @@ Unlike generic agricultural tutorials, AgroVision combines agronomic advice with
 
 ---
 
-## ⚙️ Quick Start & Testing Guide for Recruiters
+## Quick Start & Testing Guide for Recruiters
 
 To run this project locally, you will need **Node.js (v16+)** and **Python (v3.8+)** installed on your system.
 
@@ -87,7 +87,7 @@ npm run dev
 
 ---
 
-## 🧪 Testing Scenarios & Sample Data
+## Testing Scenarios & Sample Data
 
 For a quick verification of the system's capabilities, you can use the following mock/test data:
 
@@ -118,7 +118,7 @@ Navigate to the **Assistant** tab and ask domain-specific questions:
 
 ---
 
-## 📡 API Reference Overview
+## API Reference Overview
 
 The Flask backend exposes a clean REST API. Here are the core endpoints:
 
@@ -135,7 +135,7 @@ The Flask backend exposes a clean REST API. Here are the core endpoints:
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```filepath
 AgroVision/
