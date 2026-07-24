@@ -42,7 +42,7 @@ Unlike generic agricultural tutorials, AgroVision combines agronomic advice with
 
 ---
 
-## Quick Start & Testing Guide for Recruiters
+## Quick Start & Testing Guide 
 
 To run this project locally, you will need **Node.js (v16+)** and **Python (v3.8+)** installed on your system.
 
