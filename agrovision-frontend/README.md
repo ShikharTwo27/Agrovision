@@ -1,12 +1,25 @@
-# React + Vite
+# AgroVision Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This directory contains the frontend code for **AgroVision**, a React web application designed to help farmers with plant disease detection, crop recommendations, and market analysis.
 
-Currently, two official plugins are available:
+## 🛠️ Technology Stack
+- **Framework**: React (Vite)
+- **Styling**: TailwindCSS
+- **Animations**: Framer Motion
+- **Charts/Visualization**: Chart.js / Recharts
+- **HTTP Client**: Axios
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ⚙️ Running Locally
+To launch the frontend interface:
+1. Ensure the backend server is running (see the root directory README).
+2. Install node dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
+4. Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+For complete project details, architecture diagrams, unique selling propositions (USPs), and testing credentials, please refer to the [Root README](../README.md).
