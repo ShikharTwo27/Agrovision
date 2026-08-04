@@ -15,14 +15,9 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-# Import TensorFlow for disease detection model
-try:
-    from tensorflow.keras.models import load_model
-    from tensorflow.keras.preprocessing import image as keras_image
-    TF_AVAILABLE = True
-except ImportError:
-    TF_AVAILABLE = False
-    print("TensorFlow not available. Disease detection will be limited.")
+# TensorFlow imports are deferred to lazy load to save memory on free hosting tiers
+TF_AVAILABLE = None
+model = None
 
 # Import custom modules
 from disease_classes import DISEASE_CLASSES, get_plant_from_class, get_disease_from_class, get_disease_info
@@ -59,19 +54,31 @@ else:
     CLASS_NAMES = DISEASE_CLASSES
     print("Warning: labels.json not found, using default DISEASE_CLASSES")
 
-if TF_AVAILABLE and os.path.exists(MODEL_PATH):
-    print(f"Loading MobileNetV2 plant disease detection model from {MODEL_PATH}...")
-    try:
-        model = load_model(MODEL_PATH, compile=False)
-        print(f"Model loaded successfully! Classes: {len(CLASS_NAMES)}")
-        print(f"Model input shape: {model.input_shape}")
-        print(f"Model output shape: {model.output_shape}")
-    except Exception as e:
-        print(f"Failed to load model: {e}")
-        model = None
-else:
-    model = None
-    print("Warning: Disease detection model not available!")
+def get_model():
+    """Lazy load the TensorFlow model to minimize memory usage on startup"""
+    global model, TF_AVAILABLE
+    if TF_AVAILABLE is None:
+        try:
+            from tensorflow.keras.models import load_model
+            TF_AVAILABLE = True
+        except ImportError:
+            TF_AVAILABLE = False
+            print("TensorFlow not available. Disease detection will be limited.")
+            
+    if TF_AVAILABLE and model is None:
+        if os.path.exists(MODEL_PATH):
+            print(f"Lazy loading MobileNetV2 plant disease detection model from {MODEL_PATH}...")
+            try:
+                model = load_model(MODEL_PATH, compile=False)
+                print(f"Model loaded successfully! Classes: {len(CLASS_NAMES)}")
+            except Exception as e:
+                print(f"Failed to load model: {e}")
+                model = None
+        else:
+            print("Warning: Disease detection model file not found!")
+            model = None
+            
+    return model, TF_AVAILABLE
 
 # Load crop recommendation model
 try:
@@ -196,12 +203,14 @@ def predict(current_user):
     file.save(img_path)
     
     try:
-        if model is not None and TF_AVAILABLE:
+        active_model, tf_avail = get_model()
+        if active_model is not None and tf_avail:
             # Use TensorFlow model for prediction
+            from tensorflow.keras.preprocessing import image as keras_image
             img = keras_image.load_img(img_path, target_size=(256, 256))
             img_array = keras_image.img_to_array(img)
             img_array = np.expand_dims(img_array, axis=0) / 255.0
-            preds = model.predict(img_array, verbose=0)
+            preds = active_model.predict(img_array, verbose=0)
             pred_class = CLASS_NAMES[np.argmax(preds[0])]
             confidence = float(np.max(preds[0]))
         else:
