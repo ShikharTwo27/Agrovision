@@ -56,8 +56,23 @@ CORS(
     allow_headers=["Content-Type", "Authorization"],
 )
 
-# Initialize database
+# Initialize database and ensure demo recruiter account exists across restarts
 init_db()
+
+def ensure_demo_user():
+    """Idempotently seed the demo account listed in README (survives ephemeral DB resets)"""
+    demo_email = os.environ.get('DEMO_USER_EMAIL', 'recruiter@agrovision.com').strip().lower()
+    demo_password = os.environ.get('DEMO_USER_PASSWORD', 'password123')
+    demo_name = os.environ.get('DEMO_USER_NAME', 'Demo Recruiter')
+    try:
+        if not get_user_by_email(demo_email):
+            password_hash = hash_password(demo_password)
+            if create_user(demo_name, demo_email, password_hash):
+                print(f"Seeded demo account: {demo_email}")
+    except Exception as e:
+        print(f"Warning: Could not seed demo account: {e}")
+
+ensure_demo_user()
 
 # Load disease detection model (MobileNetV2 - 38 classes PlantVillage)
 MODEL_PATH = os.path.join('models', 'mobilenetv2_plantvillage.h5')
@@ -134,8 +149,8 @@ def signup():
         if not data or not all(k in data for k in ['username', 'email', 'password']):
             return jsonify({'error': 'Missing required fields: username, email, password'}), 400
         
-        name = data['username']
-        email = data['email']
+        name = data['username'].strip()
+        email = data['email'].strip().lower()
         password = data['password']
         
         # Check if user already exists
@@ -175,7 +190,7 @@ def login():
         if not data or not all(k in data for k in ['email', 'password']):
             return jsonify({'error': 'Missing required fields: email, password'}), 400
         
-        email = data['email']
+        email = data['email'].strip().lower()
         password = data['password']
         
         # Get user from database
