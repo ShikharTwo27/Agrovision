@@ -61,9 +61,9 @@ init_db()
 
 def ensure_demo_user():
     """Idempotently seed the demo account listed in README (survives ephemeral DB resets)"""
-    demo_email = os.environ.get('DEMO_USER_EMAIL', 'recruiter@agrovision.com').strip().lower()
-    demo_password = os.environ.get('DEMO_USER_PASSWORD', 'password123')
-    demo_name = os.environ.get('DEMO_USER_NAME', 'Demo Recruiter')
+    demo_email = os.environ.get('DEMO_USER_EMAIL', 'user@agrovision.com').strip().lower()
+    demo_password = os.environ.get('DEMO_USER_PASSWORD', 'user123')
+    demo_name = os.environ.get('DEMO_USER_NAME', 'Demo User')
     try:
         if not get_user_by_email(demo_email):
             password_hash = hash_password(demo_password)

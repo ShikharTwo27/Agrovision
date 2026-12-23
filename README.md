@@ -93,8 +93,8 @@ For a quick verification of the system's capabilities, you can use the following
 
 ### User Credentials
 Skip registration by logging in with this pre-configured test account:
-- **Email**: `recruiter@agrovision.com`
-- **Password**: `password123`
+- **Email**: `user@agrovision.com`
+- **Password**: `user123`
 
 ### Scenario A: Crop & Financial Recommendations
 Navigate to the **Recommendations** tab and input the following values to see the ML model and Economic Engine in action:
