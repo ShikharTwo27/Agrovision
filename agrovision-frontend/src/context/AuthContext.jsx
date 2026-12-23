@@ -37,7 +37,11 @@ export const AuthProvider = ({ children }) => {
         throw new Error('No token received');
       }
     } catch (error) {
-      const errorMessage = error.response?.data?.error || 'Login failed. Please check your credentials.';
+      const errorMessage =
+        error.response?.data?.error ||
+        (!error.response
+          ? 'Cannot reach the server. It may be waking up from sleep—please wait a moment and try again.'
+          : 'Login failed. Please check your credentials.');
       toast.error(errorMessage);
       throw error;
     }
@@ -55,7 +59,11 @@ export const AuthProvider = ({ children }) => {
         throw new Error('No token received');
       }
     } catch (error) {
-      const errorMessage = error.response?.data?.error || 'Signup failed. Please try again.';
+      const errorMessage =
+        error.response?.data?.error ||
+        (!error.response
+          ? 'Cannot reach the server. It may be waking up from sleep—please wait a moment and try again.'
+          : 'Signup failed. Please try again.');
       toast.error(errorMessage);
       throw error;
     }

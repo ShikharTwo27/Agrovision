@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom';
 import ProtectedRoute from './components/ProtectedRoute';
 import Navbar from './components/Navbar';
+import BackendStatusBanner from './components/BackendStatusBanner';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Scan from './pages/Scan';
@@ -20,6 +21,7 @@ function App() {
   return (
     <div className="flex flex-col min-h-screen">
       <Navbar />
+      <BackendStatusBanner />
       <main className="flex-grow container mx-auto p-4 sm:p-6 lg:p-8">
         <Routes>
           <Route path="/" element={<Home />} />

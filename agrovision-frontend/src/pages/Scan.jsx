@@ -32,6 +32,7 @@ function Scan() {
         headers: {
           'Content-Type': 'multipart/form-data',
         },
+        timeout: 120000,
       });
       setResult(response.data); // Use backend response
       toast.success('Scan complete!');

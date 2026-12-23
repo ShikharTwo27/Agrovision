@@ -2,8 +2,10 @@
 AgroVision Backend - Complete Application
 Includes authentication, database, AI assistant, and all features
 """
+import re
 from flask import Flask, request, jsonify, send_file
 from flask_cors import CORS
+from werkzeug.middleware.proxy_fix import ProxyFix
 import numpy as np
 import os
 import pickle
@@ -33,8 +35,26 @@ from report_generator import generate_html_report, save_report_html
 import price_engine
 
 app = Flask(__name__)
-CORS(app, origins=["http://localhost:3000", "http://localhost:5173", "http://localhost:5174"], 
-     supports_credentials=True, allow_headers=["Content-Type", "Authorization"])
+app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_host=1)
+
+# Allow local dev, Vercel preview/production domains, and any custom CORS_ORIGINS
+default_origins = [
+    "http://localhost:3000",
+    "http://localhost:5173",
+    "http://localhost:5174",
+    re.compile(r"^https://.*\.vercel\.app$"),
+]
+extra_origins = [
+    origin.strip().rstrip('/')
+    for origin in os.environ.get("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+CORS(
+    app,
+    origins=default_origins + extra_origins,
+    supports_credentials=True,
+    allow_headers=["Content-Type", "Authorization"],
+)
 
 # Initialize database
 init_db()
@@ -1078,13 +1098,24 @@ def yield_estimation(current_user):
     except Exception as e:
         return jsonify({'error': f'Yield estimation failed: {str(e)}'}), 500
 
+@app.route('/', methods=['GET'])
+def index():
+    """Root endpoint for uptime checks and service info"""
+    return jsonify({
+        'service': 'AgroVision API',
+        'status': 'healthy',
+        'version': '2.0.0',
+        'health': '/health'
+    })
+
 @app.route('/health', methods=['GET'])
 def health():
-    """Check API health and available features"""
+    """Check API health and available features without triggering lazy ML load"""
     return jsonify({
         'status': 'healthy',
         'features': {
             'disease_detection': model is not None,
+            'disease_model_available': os.path.exists(MODEL_PATH),
             'crop_recommendation': CROP_MODEL_LOADED,
             'fertilizer_recommendation': FERTILIZER_DATA_LOADED,
             'authentication': True,
